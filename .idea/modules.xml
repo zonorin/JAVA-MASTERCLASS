@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/00_Test/00_Test.iml" filepath="$PROJECT_DIR$/00_Test/00_Test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/01_JavaFundamentals/01_JavaFundamentals.iml" filepath="$PROJECT_DIR$/01_JavaFundamentals/01_JavaFundamentals.iml" />
+      <module fileurl="file://$PROJECT_DIR$/02_KeywordsAndExpressions/02_KeywordsAndExpressions.iml" filepath="$PROJECT_DIR$/02_KeywordsAndExpressions/02_KeywordsAndExpressions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/03_StatementsWhiteSpaceAndIndenting/03_StatementsWhiteSpaceAndIndenting.iml" filepath="$PROJECT_DIR$/03_StatementsWhiteSpaceAndIndenting/03_StatementsWhiteSpaceAndIndenting.iml" />
+      <module fileurl="file://$PROJECT_DIR$/04_IfKeywordAndCodeBlocks/04_IfKeywordAndCodeBlocks.iml" filepath="$PROJECT_DIR$/04_IfKeywordAndCodeBlocks/04_IfKeywordAndCodeBlocks.iml" />
+      <module fileurl="file://$PROJECT_DIR$/05_FirstMethodChallenge/05_FirstMethodChallenge.iml" filepath="$PROJECT_DIR$/05_FirstMethodChallenge/05_FirstMethodChallenge.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/JavaMasterclass.iml" filepath="$PROJECT_DIR$/.idea/JavaMasterclass.iml" />
+    </modules>
+  </component>
+</project>
